@@ -6,9 +6,9 @@ public class IdentificadorPlacas {
         // Acre: MZN a NAG (20), NXR a NXT (3), OVG a OVG (1), OXP a OXP (1), QLU a QLZ (6), QWM a QWQ (5)
         // - Total placas nos intervalos: 36
         // Amazonas: JWF a JXY (46), NOI a NPB (20), OAA a OAO (15), OXM a OXM (1), PHA a PHZ (26), QZA a QZZ (26)
-        // - Total placas: 134
+        // - Total placas nos intervalos: 134
         // Rondônia: NBB a NEH (85), OHL a OHW (12), OXL a OXL (1), QRA a QRA (1), QTA a QTJ (10), RSU a RSZ (6)
-        // - Total placas: 115
+        // - Total placas nos intervalos: 115
         // A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
 
         ListaDinamica<String> acre = new ListaDinamica<>();
